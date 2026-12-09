@@ -1,0 +1,10 @@
+langchain
+langchain-openai
+langchain-google-genai
+python-dotenv
+pypdf
+fonttools
+langchain-chroma
+langchain-text-splitters
+chromadb
+gradio
